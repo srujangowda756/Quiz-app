@@ -77,12 +77,6 @@ Keys must be question1 to question{N}, each with this structure:
 REQUIRED_KEYS = {"q", "opt1", "opt2", "opt3", "opt4", "ans"}
 MAX_ATTEMPTS = 3
 
-- Exactly {NO_OF_QUESTIONS} questions.
-- Exactly 4 options per question.
-- Exactly one correct answer per question.
-- Every ans must match one option.
-- No additional keys.
-"""
 
 def _build_constraints(n: int) -> str:
     # Different subtopic for each question (repeat only if n > len(SUBTOPICS))
