@@ -3,17 +3,11 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from routes.question import question
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    yield
-    await engine.dispose()
-
 
 app = FastAPI(
     title="Quiz app",
     description="the quiz app you need",
     version="1.0.0",
-    lifespan=lifespan
 )
 
 
